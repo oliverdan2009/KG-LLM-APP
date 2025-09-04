@@ -1,4 +1,4 @@
-# CartoncapsAI Prototype
+# Carton Caps AI Prototype
 
 ## Environment Setup
 ### Prerequisites
@@ -8,8 +8,8 @@
 ### Installation
 1. Clone the repository
   ```bash
-  git clone https://github.com/oliverdan2009/RAG-LLM-APP.git
-  cd RAG-LLM-APP
+  git clone https://github.com/oliverdan2009/KG-LLM-APP.git
+  cd KG-LLM-APP
   ```
 2. Create and activate a virtual environment (optional but recommended)
   ```bash
